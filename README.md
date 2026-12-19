@@ -1,6 +1,6 @@
 # ⌚ Lupus WearOS Patches
 
-Patches for Wear OS apps I use, built with the [Morphe](https://morphe.software) patcher.
+Patches for Wear OS apps, built with the [Morphe](https://morphe.software) patcher.
 
 ## 📥 How to use these patches
 
@@ -13,9 +13,6 @@ Or use the button below:
 <a href="https://morphe.software/add-source?github=LWLupus/Lupus-WearOs-Patches">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
-
-The apps in `PulledSplitApks` are split APKs (base + `split_config.*.apk`). Either feed Morphe Manager
-an `.apks` / `.xapk` bundle made from the split folder, or let Morphe Desktop merge the splits before patching.
 
 ## 🩹 Patches list
 
@@ -52,6 +49,6 @@ Releases are created by `.github/workflows/release.yml` from semantic commits (`
 
 Lupus WearOS Patches are licensed under the [GNU General Public License v3.0](LICENSE).
 
-This project is not affiliated with or endorsed by Morphe, Google, Gameloft, Kusik, or MustBeFun.
+This project is not affiliated with or endorsed by Morphe, Google, Kusik, or MustBeFun.
 All app names and trademarks belong to their respective owners. Patches are provided for personal
 use on apps you own; you are responsible for how you use them.
