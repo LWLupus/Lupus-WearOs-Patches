@@ -32,33 +32,6 @@ an `.apks` / `.xapk` bundle made from the split folder, or let Morphe Desktop me
 
 <!-- PATCHES_END -->
 
-## 🔍 Patch details
-
-### Wrist Chess — Unlock Pro
-
-Wrist Chess checks Pro through RevenueCat. The helper `cf6.d(CustomerInfo)` returns whether the `pro`
-entitlement is active; its result feeds `StoreState.isPro`, which drives the Pro state of the app.
-The patch replaces that method with `return true`. Because it runs on every customer-info update, the
-cached entitlement (offline start) and freshly fetched purchases both report Pro.
-
-The fingerprint anchors on the `"pro"` entitlement lookup in `LinkedHashMap.get` rather than on the
-obfuscated class/method name, so it keeps working after R8 renames classes in a new release.
-
-### FingerGun-MotionGame — Unlock VIP (Pro)
-
-FingerGun is a Unity IL2CPP game. Its native code lives in `lib/armeabi-v7a/libil2cpp.so`, inside
-`split_config.armeabi_v7a.apk`.
-
-`MainUI.OnEnable()` reads `InGamePurchaseProcesser.get_IsLock()`, stores `!IsLock` as the global Pro
-flag, and every `GameModeLevelManager` uses that flag (`CanPlayThisGame()` → `LockUI.SetLockState()`).
-The patch replaces two ARM32 functions in `libil2cpp.so`:
-
-- `InGamePurchaseProcesser.get_IsLock()` → always `false`
-- `InGamePurchaseProcesser.CheckIfProductPurchased(string)` → always `true`
-
-Each function is located by a unique byte signature taken from its compiled body. If a future version
-changes those bytes the patch fails with a clear error instead of corrupting the library.
-
 ## 🛠️ Building locally
 
 Requirements: JDK 21 and the Android SDK (the Morphe patches Gradle plugin resolves the rest).
