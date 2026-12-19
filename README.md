@@ -20,16 +20,12 @@ an `.apks` / `.xapk` bundle made from the split folder, or let Morphe Desktop me
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
+> **[v1.0.0](https://github.com/LWLupus/Lupus-WearOs-Patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-| App | Package | Supported version | Patch | What it does |
+| # | App | Patches | Version | Package |
 |---|---|---|---|---|
-| Wrist Chess | `net.kusik.wristchess` | 1.12.0 (197) | **Unlock Pro** | Treats the RevenueCat `pro` entitlement as active, removing the Pro paywall and enabling the Pro features. |
-| FingerGun-MotionGame | `com.MustBeFun.FingerGunMotionGame` | 0.5.1 (21) | **Unlock VIP (Pro)** | Treats the one-time VIP purchase as owned, removing the Pro paywall and unlocking all VIP games. Requires the `armeabi-v7a` split with `libil2cpp.so`. |
-
-> **Asphalt Track Star** (`com.gameloft.android.GloftA6GP`, 1.1.6) was also inspected, but no patch is
-> included: the app is free with no ads and no in-app purchases (its embedded J2ME jar is the `NONIGP`
-> build and the manifest has no `INTERNET` permission), so there is no premium tier to unlock.
-
+| 1 | <img src="https://publicmetadata.co.uk/com.MustBeFun.FingerGunMotionGame" width="24" height="24" align="absmiddle" alt=""> [**FingerGun-MotionGame (Wear OS)**](PATCHES.md#fingergun-motiongame-wear-os-commustbefunfingergunmotiongame) | 1 | `0.5.1` | [`com.MustBeFun.FingerGunMotionGame`](https://play.google.com/store/apps/details?id=com.MustBeFun.FingerGunMotionGame) |
+| 2 | <img src="https://publicmetadata.co.uk/net.kusik.wristchess" width="24" height="24" align="absmiddle" alt=""> [**Wrist Chess (Wear OS)**](PATCHES.md#wrist-chess-wear-os-netkusikwristchess) | 1 | `1.12.0` | [`net.kusik.wristchess`](https://play.google.com/store/apps/details?id=net.kusik.wristchess) |
 <!-- PATCHES_END -->
 
 ## 🛠️ Building locally
