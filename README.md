@@ -14,7 +14,7 @@ Or use the button below:
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
-> **Tip:** If you can't find the APKs, pull them from your watch. I'd recommend Geminiman WearOS Manager.
+> **Tip:** If you can't find the APKs, pull them from your watch. I'd recommend Geminiman WearOS Manager. Then just zip up the split apks and finally rename the .zip as .xapk and you are ready to go.
 
 ## 🩹 Patches list
 
