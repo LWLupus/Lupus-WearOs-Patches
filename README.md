@@ -14,6 +14,8 @@ Or use the button below:
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48">
 </a>
 
+> **Tip:** If you can't find the APKs, pull them from your watch. I'd recommend Geminiman WearOS Manager.
+
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
