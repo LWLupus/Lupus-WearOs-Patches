@@ -22,10 +22,10 @@ an `.apks` / `.xapk` bundle made from the split folder, or let Morphe Desktop me
 <!-- PATCHES_START -->
 > **[v1.0.0](https://github.com/LWLupus/Lupus-WearOs-Patches/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**2 patches** across **2 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
-| # | App | Patches | Version | Package |
+| # | App | Version | Package | Patches |
 |---|---|---|---|---|
-| 1 | <img src="https://publicmetadata.co.uk/com.MustBeFun.FingerGunMotionGame" width="24" height="24" align="absmiddle" alt=""> [**FingerGun-MotionGame (Wear OS)**](PATCHES.md#fingergun-motiongame-wear-os-commustbefunfingergunmotiongame) | 1 | `0.5.1` | [`com.MustBeFun.FingerGunMotionGame`](https://play.google.com/store/apps/details?id=com.MustBeFun.FingerGunMotionGame) |
-| 2 | <img src="https://publicmetadata.co.uk/net.kusik.wristchess" width="24" height="24" align="absmiddle" alt=""> [**Wrist Chess (Wear OS)**](PATCHES.md#wrist-chess-wear-os-netkusikwristchess) | 1 | `1.12.0` | [`net.kusik.wristchess`](https://play.google.com/store/apps/details?id=net.kusik.wristchess) |
+| 1 | <img src="https://publicmetadata.co.uk/com.MustBeFun.FingerGunMotionGame" width="24" height="24" align="absmiddle" alt=""> [**FingerGun-MotionGame (Wear OS)**](PATCHES.md#fingergun-motiongame-wear-os-commustbefunfingergunmotiongame) | `0.5.1` | [`com.MustBeFun.FingerGunMotionGame`](https://play.google.com/store/apps/details?id=com.MustBeFun.FingerGunMotionGame) | **Unlock VIP (Pro)** |
+| 2 | <img src="https://publicmetadata.co.uk/net.kusik.wristchess" width="24" height="24" align="absmiddle" alt=""> [**Wrist Chess (Wear OS)**](PATCHES.md#wrist-chess-wear-os-netkusikwristchess) | `1.12.0` | [`net.kusik.wristchess`](https://play.google.com/store/apps/details?id=net.kusik.wristchess) | **Unlock Pro** |
 <!-- PATCHES_END -->
 
 ## 🛠️ Building locally

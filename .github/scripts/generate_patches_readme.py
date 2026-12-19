@@ -292,19 +292,20 @@ def versions_line(targets):
     return "**Supported versions:** " + " ".join(f"`{escape(label)}`" for label in labels)
 
 
-def index_row(index, app_name, package_name, count, labels):
+def index_row(index, app_name, package_name, patches, labels):
     """One row of the compact README index table."""
     app_cell = f"[**{markdown_cell(app_name)}**](PATCHES.md#{app_anchor(app_name, package_name)})"
     icon = app_icon(package_name, 24, inline=True)
     if icon:
         app_cell = f"{icon} {app_cell}"
-    version_cell = ", ".join(f"`{escape(label)}`" for label in labels) if labels else "—"
+    version_cell = ", ".join(f"`{escape(label)}`" for label in labels) if labels else "-"
     package_cell = (
         f"[`{escape(package_name, quote=False)}`]({play_store_link(package_name)})"
         if package_name
-        else "—"
+        else "-"
     )
-    return f"| {index} | {app_cell} | {count} | {version_cell} | {package_cell} |"
+    patches_cell = ", ".join(f"**{markdown_cell(patch['name'])}**" for patch in patches) if patches else "-"
+    return f"| {index} | {app_cell} | {version_cell} | {package_cell} | {patches_cell} |"
 
 
 def build_readme_section():
@@ -315,7 +316,7 @@ def build_readme_section():
         f"{totals_label()}"
         f"&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)",
         "",
-        "| # | App | Patches | Version | Package |",
+        "| # | App | Version | Package | Patches |",
         "|---|---|---|---|---|",
     ]
 
@@ -326,13 +327,13 @@ def build_readme_section():
                 index,
                 entry["name"],
                 entry["package"],
-                len(patches),
+                patches,
                 version_labels(entry["targets"]),
             )
         )
 
     if universal:
-        lines.append(index_row(len(sorted_packages) + 1, "Universal", "", len(universal), []))
+        lines.append(index_row(len(sorted_packages) + 1, "Universal", "", universal, []))
 
     return "\n".join(lines)
 
